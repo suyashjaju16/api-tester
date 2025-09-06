@@ -1,0 +1,282 @@
+{
+  "spec": {
+    "title": "Petstore API",
+    "version": "1.0.0",
+    "description": "A sample API that uses a petstore as an example to demonstrate features in the OpenAPI 3.0 specification"
+  },
+  "endpoints": [
+    "/pets",
+    "/pets",
+    "/pets/{petId}",
+    "/pets/{petId}",
+    "/pets/{petId}"
+  ],
+  "testCases": [
+    {
+      "id": "test-1",
+      "name": "GET /pets - Happy Path",
+      "description": "Test successful GET request to /pets",
+      "type": "happy_path",
+      "endpoint": "/pets",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/pets",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-2",
+      "name": "GET /pets - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/pets",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/pets",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-3",
+      "name": "POST /pets - Happy Path",
+      "description": "Test successful POST request to /pets",
+      "type": "happy_path",
+      "endpoint": "/pets",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/pets",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-4",
+      "name": "POST /pets - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/pets",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/pets",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-5",
+      "name": "GET /pets/{petId} - Happy Path",
+      "description": "Test successful GET request to /pets/{petId}",
+      "type": "happy_path",
+      "endpoint": "/pets/{petId}",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-6",
+      "name": "GET /pets/{petId} - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/pets/{petId}",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-7",
+      "name": "PUT /pets/{petId} - Happy Path",
+      "description": "Test successful PUT request to /pets/{petId}",
+      "type": "happy_path",
+      "endpoint": "/pets/{petId}",
+      "method": "put",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "put",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-8",
+      "name": "PUT /pets/{petId} - Invalid Data",
+      "description": "Test PUT request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/pets/{petId}",
+      "method": "put",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "put",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-9",
+      "name": "DELETE /pets/{petId} - Happy Path",
+      "description": "Test successful DELETE request to /pets/{petId}",
+      "type": "happy_path",
+      "endpoint": "/pets/{petId}",
+      "method": "delete",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "delete",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-10",
+      "name": "DELETE /pets/{petId} - Invalid Data",
+      "description": "Test DELETE request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/pets/{petId}",
+      "method": "delete",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/pets/{petId}",
+        "method": "delete",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    }
+  ],
+  "summary": {
+    "totalTests": 10,
+    "byType": {
+      "happy_path": 5,
+      "invalid_data": 5
+    },
+    "byPriority": {
+      "high": 5,
+      "medium": 5
+    }
+  }
+}
