@@ -1,27 +1,38 @@
 {
   "spec": {
-    "title": "Petstore API",
-    "version": "1.0.0",
-    "description": "A sample API that uses a petstore as an example to demonstrate features in the OpenAPI 3.0 specification"
+    "title": "E-Commerce API",
+    "version": "2.1.0",
+    "description": "A comprehensive e-commerce platform API with products, orders, users, and payments"
   },
   "endpoints": [
-    "/pets",
-    "/pets",
-    "/pets/{petId}",
-    "/pets/{petId}",
-    "/pets/{petId}"
+    "/products",
+    "/products",
+    "/products/{productId}",
+    "/products/{productId}",
+    "/products/{productId}",
+    "/products/{productId}/reviews",
+    "/products/{productId}/reviews",
+    "/categories",
+    "/categories",
+    "/categories/{categoryId}",
+    "/users",
+    "/users/{userId}",
+    "/orders",
+    "/orders",
+    "/orders/{orderId}",
+    "/payments"
   ],
   "testCases": [
     {
       "id": "test-1",
-      "name": "GET /pets - Happy Path",
-      "description": "Test successful GET request to /pets",
+      "name": "GET /products - Happy Path",
+      "description": "Test successful GET request to /products",
       "type": "happy_path",
-      "endpoint": "/pets",
+      "endpoint": "/products",
       "method": "get",
       "scenario": "Valid request with proper data",
       "request": {
-        "path": "/pets",
+        "path": "/products",
         "method": "get",
         "headers": {
           "Content-Type": "application/json"
@@ -38,14 +49,14 @@
     },
     {
       "id": "test-2",
-      "name": "GET /pets - Invalid Data",
+      "name": "GET /products - Invalid Data",
       "description": "Test GET request with invalid data",
       "type": "invalid_data",
-      "endpoint": "/pets",
+      "endpoint": "/products",
       "method": "get",
       "scenario": "Request with invalid or malformed data",
       "request": {
-        "path": "/pets",
+        "path": "/products",
         "method": "get",
         "headers": {
           "Content-Type": "application/json"
@@ -65,14 +76,14 @@
     },
     {
       "id": "test-3",
-      "name": "POST /pets - Happy Path",
-      "description": "Test successful POST request to /pets",
+      "name": "POST /products - Happy Path",
+      "description": "Test successful POST request to /products",
       "type": "happy_path",
-      "endpoint": "/pets",
+      "endpoint": "/products",
       "method": "post",
       "scenario": "Valid request with proper data",
       "request": {
-        "path": "/pets",
+        "path": "/products",
         "method": "post",
         "headers": {
           "Content-Type": "application/json"
@@ -89,14 +100,14 @@
     },
     {
       "id": "test-4",
-      "name": "POST /pets - Invalid Data",
+      "name": "POST /products - Invalid Data",
       "description": "Test POST request with invalid data",
       "type": "invalid_data",
-      "endpoint": "/pets",
+      "endpoint": "/products",
       "method": "post",
       "scenario": "Request with invalid or malformed data",
       "request": {
-        "path": "/pets",
+        "path": "/products",
         "method": "post",
         "headers": {
           "Content-Type": "application/json"
@@ -116,14 +127,14 @@
     },
     {
       "id": "test-5",
-      "name": "GET /pets/{petId} - Happy Path",
-      "description": "Test successful GET request to /pets/{petId}",
+      "name": "GET /products/{productId} - Happy Path",
+      "description": "Test successful GET request to /products/{productId}",
       "type": "happy_path",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "get",
       "scenario": "Valid request with proper data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "get",
         "headers": {
           "Content-Type": "application/json"
@@ -140,14 +151,14 @@
     },
     {
       "id": "test-6",
-      "name": "GET /pets/{petId} - Invalid Data",
+      "name": "GET /products/{productId} - Invalid Data",
       "description": "Test GET request with invalid data",
       "type": "invalid_data",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "get",
       "scenario": "Request with invalid or malformed data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "get",
         "headers": {
           "Content-Type": "application/json"
@@ -167,14 +178,14 @@
     },
     {
       "id": "test-7",
-      "name": "PUT /pets/{petId} - Happy Path",
-      "description": "Test successful PUT request to /pets/{petId}",
+      "name": "PUT /products/{productId} - Happy Path",
+      "description": "Test successful PUT request to /products/{productId}",
       "type": "happy_path",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "put",
       "scenario": "Valid request with proper data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "put",
         "headers": {
           "Content-Type": "application/json"
@@ -191,14 +202,14 @@
     },
     {
       "id": "test-8",
-      "name": "PUT /pets/{petId} - Invalid Data",
+      "name": "PUT /products/{productId} - Invalid Data",
       "description": "Test PUT request with invalid data",
       "type": "invalid_data",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "put",
       "scenario": "Request with invalid or malformed data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "put",
         "headers": {
           "Content-Type": "application/json"
@@ -218,14 +229,14 @@
     },
     {
       "id": "test-9",
-      "name": "DELETE /pets/{petId} - Happy Path",
-      "description": "Test successful DELETE request to /pets/{petId}",
+      "name": "DELETE /products/{productId} - Happy Path",
+      "description": "Test successful DELETE request to /products/{productId}",
       "type": "happy_path",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "delete",
       "scenario": "Valid request with proper data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "delete",
         "headers": {
           "Content-Type": "application/json"
@@ -242,15 +253,576 @@
     },
     {
       "id": "test-10",
-      "name": "DELETE /pets/{petId} - Invalid Data",
+      "name": "DELETE /products/{productId} - Invalid Data",
       "description": "Test DELETE request with invalid data",
       "type": "invalid_data",
-      "endpoint": "/pets/{petId}",
+      "endpoint": "/products/{productId}",
       "method": "delete",
       "scenario": "Request with invalid or malformed data",
       "request": {
-        "path": "/pets/{petId}",
+        "path": "/products/{productId}",
         "method": "delete",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-11",
+      "name": "GET /products/{productId}/reviews - Happy Path",
+      "description": "Test successful GET request to /products/{productId}/reviews",
+      "type": "happy_path",
+      "endpoint": "/products/{productId}/reviews",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/products/{productId}/reviews",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-12",
+      "name": "GET /products/{productId}/reviews - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/products/{productId}/reviews",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/products/{productId}/reviews",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-13",
+      "name": "POST /products/{productId}/reviews - Happy Path",
+      "description": "Test successful POST request to /products/{productId}/reviews",
+      "type": "happy_path",
+      "endpoint": "/products/{productId}/reviews",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/products/{productId}/reviews",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-14",
+      "name": "POST /products/{productId}/reviews - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/products/{productId}/reviews",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/products/{productId}/reviews",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-15",
+      "name": "GET /categories - Happy Path",
+      "description": "Test successful GET request to /categories",
+      "type": "happy_path",
+      "endpoint": "/categories",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/categories",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-16",
+      "name": "GET /categories - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/categories",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/categories",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-17",
+      "name": "POST /categories - Happy Path",
+      "description": "Test successful POST request to /categories",
+      "type": "happy_path",
+      "endpoint": "/categories",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/categories",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-18",
+      "name": "POST /categories - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/categories",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/categories",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-19",
+      "name": "GET /categories/{categoryId} - Happy Path",
+      "description": "Test successful GET request to /categories/{categoryId}",
+      "type": "happy_path",
+      "endpoint": "/categories/{categoryId}",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/categories/{categoryId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-20",
+      "name": "GET /categories/{categoryId} - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/categories/{categoryId}",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/categories/{categoryId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-21",
+      "name": "POST /users - Happy Path",
+      "description": "Test successful POST request to /users",
+      "type": "happy_path",
+      "endpoint": "/users",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/users",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-22",
+      "name": "POST /users - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/users",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/users",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-23",
+      "name": "GET /users/{userId} - Happy Path",
+      "description": "Test successful GET request to /users/{userId}",
+      "type": "happy_path",
+      "endpoint": "/users/{userId}",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/users/{userId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-24",
+      "name": "GET /users/{userId} - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/users/{userId}",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/users/{userId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-25",
+      "name": "GET /orders - Happy Path",
+      "description": "Test successful GET request to /orders",
+      "type": "happy_path",
+      "endpoint": "/orders",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/orders",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-26",
+      "name": "GET /orders - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/orders",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/orders",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-27",
+      "name": "POST /orders - Happy Path",
+      "description": "Test successful POST request to /orders",
+      "type": "happy_path",
+      "endpoint": "/orders",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/orders",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-28",
+      "name": "POST /orders - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/orders",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/orders",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-29",
+      "name": "GET /orders/{orderId} - Happy Path",
+      "description": "Test successful GET request to /orders/{orderId}",
+      "type": "happy_path",
+      "endpoint": "/orders/{orderId}",
+      "method": "get",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/orders/{orderId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-30",
+      "name": "GET /orders/{orderId} - Invalid Data",
+      "description": "Test GET request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/orders/{orderId}",
+      "method": "get",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/orders/{orderId}",
+        "method": "get",
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "body": {
+          "invalid": "data"
+        }
+      },
+      "expectedResponse": {
+        "status": 400
+      },
+      "assertions": [
+        "Response status should be 400",
+        "Response should contain error message"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "test-31",
+      "name": "POST /payments - Happy Path",
+      "description": "Test successful POST request to /payments",
+      "type": "happy_path",
+      "endpoint": "/payments",
+      "method": "post",
+      "scenario": "Valid request with proper data",
+      "request": {
+        "path": "/payments",
+        "method": "post",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "expectedResponse": {
+        "status": 200
+      },
+      "assertions": [
+        "Response status should be 200",
+        "Response should have valid JSON body"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "test-32",
+      "name": "POST /payments - Invalid Data",
+      "description": "Test POST request with invalid data",
+      "type": "invalid_data",
+      "endpoint": "/payments",
+      "method": "post",
+      "scenario": "Request with invalid or malformed data",
+      "request": {
+        "path": "/payments",
+        "method": "post",
         "headers": {
           "Content-Type": "application/json"
         },
@@ -269,14 +841,14 @@
     }
   ],
   "summary": {
-    "totalTests": 10,
+    "totalTests": 32,
     "byType": {
-      "happy_path": 5,
-      "invalid_data": 5
+      "happy_path": 16,
+      "invalid_data": 16
     },
     "byPriority": {
-      "high": 5,
-      "medium": 5
+      "high": 16,
+      "medium": 16
     }
   }
 }

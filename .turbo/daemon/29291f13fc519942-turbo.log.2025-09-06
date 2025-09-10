@@ -1,0 +1,114 @@
+2025-09-06T07:14:59.602902Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo/cookies/.turbo-cookie"), AnchoredSystemPathBuf(".turbo/cookies/1.cookie")}
+2025-09-06T07:14:59.602912Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:15:23.603044Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/test-plan.json")}
+2025-09-06T07:15:23.603069Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:22:32.803179Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/ecommerce-api.json")}
+2025-09-06T07:22:32.803251Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:22:33.203640Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/ecommerce-api.json")}
+2025-09-06T07:22:33.203651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:22:49.603006Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/test-plan.json")}
+2025-09-06T07:22:49.603024Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:23:11.903442Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/test-plan.json")}
+2025-09-06T07:23:11.903464Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:23:11.980122Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-06T07:23:41.102756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/user-management-api.json")}
+2025-09-06T07:23:41.102777Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:23:41.303932Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/user-management-api.json")}
+2025-09-06T07:23:41.303941Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:26:02.303173Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/blog-api.json")}
+2025-09-06T07:26:02.303194Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:26:02.403088Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/blog-api.json")}
+2025-09-06T07:26:02.403100Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:33.203376Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/financial-api.json")}
+2025-09-06T07:28:33.203398Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:33.302824Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/financial-api.json")}
+2025-09-06T07:28:33.302834Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:48.603928Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/simple-api.json")}
+2025-09-06T07:28:48.603943Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:48.803297Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/simple-api.json")}
+2025-09-06T07:28:48.803307Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:59.403533Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/README.md")}
+2025-09-06T07:28:59.403554Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:28:59.503048Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/README.md")}
+2025-09-06T07:28:59.503057Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:39:05.140638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("examples/financial-api.json"), AnchoredSystemPathBuf("examples/user-management-api.json"), AnchoredSystemPathBuf("examples/README.md"), AnchoredSystemPathBuf("examples/simple-api.json"), AnchoredSystemPathBuf("examples/ecommerce-api.json"), AnchoredSystemPathBuf("examples/blog-api.json")}
+2025-09-06T07:39:05.143040Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:39:15.916476Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/test-plan.json")}
+2025-09-06T07:39:15.916498Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:39:15.971946Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-06T07:40:39.216512Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-tests/route.ts")}
+2025-09-06T07:40:39.216534Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:40:43.816473Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-tests/route.ts")}
+2025-09-06T07:40:43.816484Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:40:50.317603Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-tests/route.ts")}
+2025-09-06T07:40:50.317615Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:40:54.016924Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-plan/route.ts")}
+2025-09-06T07:40:54.016933Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:40:58.316899Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-plan/route.ts")}
+2025-09-06T07:40:58.316907Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:41:02.516542Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-plan/route.ts")}
+2025-09-06T07:41:02.516553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:42:28.019484Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:42:28.019506Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:42:36.117468Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:42:36.117479Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:42:40.020841Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:42:40.020853Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:42:49.317865Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:42:49.317874Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:43:24.316744Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:43:24.316797Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:43:24.617574Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:43:24.617587Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:43:36.917051Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/web/src/app/api/generate-tests/route.ts")}
+2025-09-06T07:43:36.917063Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }}))
+2025-09-06T07:43:39.717826Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:43:39.717835Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:44:00.921321Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:44:00.921350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:44:01.018189Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:44:01.018200Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:44:01.417633Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:44:01.417644Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:44:03.519242Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:44:03.519251Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:45:39.018535Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:45:39.018551Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:45:39.119210Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests"), AnchoredSystemPathBuf("")}
+2025-09-06T07:45:39.119220Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:45:39.518151Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:45:39.518160Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:46:23.618756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/cli/src/commands/gen.ts")}
+2025-09-06T07:46:23.618794Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/cli"), path: AnchoredSystemPathBuf("apps/cli") }}))
+2025-09-06T07:46:31.619105Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:46:31.619122Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:46:31.719381Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests"), AnchoredSystemPathBuf("")}
+2025-09-06T07:46:31.719388Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:47:01.045952Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps/cli/src/commands/gen.ts"), AnchoredSystemPathBuf("apps/web/src/app/api/generate-plan/route.ts"), AnchoredSystemPathBuf("apps/web/src/app/api/generate-tests/route.ts")}
+2025-09-06T07:47:01.045980Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@api-tester/web"), path: AnchoredSystemPathBuf("apps/web") }, WorkspacePackage { name: Other("@api-tester/cli"), path: AnchoredSystemPathBuf("apps/cli") }}))
+2025-09-06T07:47:01.136246Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-06T07:47:01.136864Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-09-06T07:47:18.319772Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:47:18.319793Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:47:18.719281Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:47:18.719292Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:47:20.962767Z  WARN turborepo_lib::package_changes_watcher: file event lagged
+2025-09-06T07:47:20.962806Z  WARN turborepo_filewatch::globwatcher: encountered filewatching error, flushing all globs: channel lagged by 118
+2025-09-06T07:47:20.962903Z  WARN turborepo_lib::package_changes_watcher: file event lagged
+2025-09-06T07:47:20.963370Z  WARN turborepo_filewatch::package_watcher: lagged behind 200 processing file watching events
+2025-09-06T07:47:21.059635Z  WARN turborepo_lib::package_changes_watcher: file event lagged
+2025-09-06T07:47:21.429160Z  WARN turborepo_lib::package_changes_watcher: file event lagged
+2025-09-06T07:47:21.429321Z  WARN turborepo_filewatch::package_watcher: lagged behind 147 processing file watching events
+2025-09-06T07:47:21.429354Z  WARN turborepo_filewatch::globwatcher: encountered filewatching error, flushing all globs: channel lagged by 148
+2025-09-06T07:49:07.020269Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:49:07.020287Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T07:49:07.119326Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:49:07.119336Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:49:07.519102Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T07:49:07.519111Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T07:49:14.822457Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-09-06T07:49:14.822467Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-09-06T08:10:09.038033Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T08:10:09.040621Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-09-06T08:10:09.623717Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("generated-tests")}
+2025-09-06T08:10:09.623727Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { join } from 'path';
-import { existsSync, readFileSync } from 'fs';
+import { existsSync, readFileSync, rmSync, mkdirSync } from 'fs';
 import { spawn } from 'child_process';
 
 export async function POST(request: NextRequest) {
@@ -17,10 +17,22 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ success: false, error: 'Specification file not found' }, { status: 404 });
     }
 
+    // Clear existing test plan to ensure fresh generation
+    const projectRoot = join(process.cwd(), '..', '..');
+    const testDir = join(projectRoot, 'generated-tests');
+    
+    if (existsSync(testDir)) {
+      console.log('Clearing existing test plan...');
+      rmSync(testDir, { recursive: true, force: true });
+    }
+    
+    // Recreate the directory
+    mkdirSync(testDir, { recursive: true });
+
     // Use the CLI to generate the plan
     return new Promise((resolve) => {
       const cliPath = join(process.cwd(), '..', 'cli', 'dist', 'index.js');
-      const child = spawn('node', [cliPath, 'plan', fullPath], {
+      const child = spawn('node', [cliPath, 'plan', fullPath, '--out', testDir], {
         cwd: process.cwd(),
         stdio: ['pipe', 'pipe', 'pipe']
       });

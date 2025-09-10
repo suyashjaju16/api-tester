@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { join } from 'path';
-import { existsSync } from 'fs';
+import { existsSync, rmSync, mkdirSync } from 'fs';
 import { spawn } from 'child_process';
 
 export async function POST(request: NextRequest) {
@@ -17,10 +17,22 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ success: false, error: 'Specification file not found' }, { status: 404 });
     }
 
+    // Clear existing test files to ensure fresh generation
+    const projectRoot = join(process.cwd(), '..', '..');
+    const testDir = join(projectRoot, 'generated-tests');
+    
+    if (existsSync(testDir)) {
+      console.log('Clearing existing test files...');
+      rmSync(testDir, { recursive: true, force: true });
+    }
+    
+    // Recreate the directory
+    mkdirSync(testDir, { recursive: true });
+
     // Use the CLI to generate tests
     return new Promise((resolve) => {
       const cliPath = join(process.cwd(), '..', 'cli', 'dist', 'index.js');
-      const child = spawn('node', [cliPath, 'gen', fullPath], {
+      const child = spawn('node', [cliPath, 'gen', fullPath, '--out', testDir], {
         cwd: process.cwd(),
         stdio: ['pipe', 'pipe', 'pipe']
       });
@@ -38,11 +50,38 @@ export async function POST(request: NextRequest) {
 
       child.on('close', (code) => {
         if (code === 0) {
-          resolve(NextResponse.json({ 
-            success: true, 
-            message: 'Tests generated successfully',
-            output: output
-          }));
+          // Install dependencies after generating tests
+          console.log('Installing test dependencies...');
+          const installChild = spawn('npm', ['install'], {
+            cwd: testDir,
+            stdio: ['pipe', 'pipe', 'pipe']
+          });
+
+          let installOutput = '';
+          let installErrorOutput = '';
+
+          installChild.stdout.on('data', (data) => {
+            installOutput += data.toString();
+          });
+
+          installChild.stderr.on('data', (data) => {
+            installErrorOutput += data.toString();
+          });
+
+          installChild.on('close', (installCode) => {
+            if (installCode === 0) {
+              resolve(NextResponse.json({ 
+                success: true, 
+                message: 'Tests generated and dependencies installed successfully',
+                output: output + '\n' + installOutput
+              }));
+            } else {
+              resolve(NextResponse.json({ 
+                success: false, 
+                error: `Failed to install dependencies: ${installErrorOutput}` 
+              }, { status: 500 }));
+            }
+          });
         } else {
           resolve(NextResponse.json({ 
             success: false, 
